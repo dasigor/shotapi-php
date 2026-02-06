@@ -1,0 +1,38 @@
+{
+    "name": "shotapi/shotapi-php",
+    "description": "Official PHP SDK for ShotAPI - Screenshot & Rendering API",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://shotapi.net",
+    "authors": [
+        {
+            "name": "ShotAPI",
+            "email": "support@shotapi.net"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "ShotAPI\\": "src/"
+        }
+    },
+    "keywords": [
+        "screenshot",
+        "api",
+        "web",
+        "capture",
+        "render",
+        "html",
+        "image",
+        "pdf"
+    ],
+    "support": {
+        "issues": "https://github.com/dasigor/shotapi-php/issues",
+        "source": "https://github.com/dasigor/shotapi-php"
+    }
+}
